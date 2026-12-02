@@ -1,0 +1,33 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Git
+.git/
+.gitignore
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dataset
+data/
+*.csv
+*.zip
+
+# Generated files
+logs/
+docs/
+tests/
+
+# IDE configuration
+.vscode/
+.idea/

@@ -1,0 +1,56 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.parquet
+
+# Database backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Logs
+logs/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Airflow runtime files
+airflow/logs/
+airflow/airflow.db
+
+# Power BI temporary files
+*.pbix.tmp
+.pbi/
+
+
+# Generated dataset inspection reports
+docs/bronze_inspection.txt
+docs/dataset_inspection.txt
+docs/relationship_validation.txt
